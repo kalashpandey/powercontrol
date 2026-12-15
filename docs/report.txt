@@ -1,0 +1,65 @@
+PowerControl  |  Engineering test report  •  v1.0
+2026-12-15T15:48:11.174Z
+Independent educational simulation • 100 ms virtual scans • factory settings
+Scope: isolated software checks only. No plant, hardware or commissioning validation.
+15 / 15 passed
+
+1. Drum balance   PASS
+Expected: 4.460 kg
+Actual:   4.460 kg
+
+2. Normal auto · 150 s   PASS
+Expected: 55 ± 1% · 150 ± 1 MW
+Actual:   54.94% · 150.00 MW
+
+3. Load step · 150 s   PASS
+Expected: 55 ± 1% · 190 ± 1 MW
+Actual:   55.01% · 190.00 MW
+
+4. Drum step · 150 s   PASS
+Expected: 65 ± 1%
+Actual:   64.89%
+
+5. Valve limits   PASS
+Expected: 100% then 0%
+Actual:   100% then 0%
+
+6. Manual feed   PASS
+Expected: 60 kg/s
+Actual:   60 kg/s
+
+7. Auto transfer   PASS
+Expected: 50 ± 0.5%
+Actual:   50.13%
+
+8. Signal failure   PASS
+Expected: BAD · start blocked
+Actual:   BAD · LT-201 signal failure
+
+9. Acknowledgement   PASS
+Expected: ACK · trip retained
+Actual:   ACK · LT-201 signal failure
+
+10. Feed failure   PASS
+Expected: Trip · no feed
+Actual:   P-201 feed pump failure · 0 kg/s
+
+11. Protection · heat   PASS
+Expected: TAHH-201 · trip
+Actual:   TAHH-201, TAH-201 · stop
+
+12. Protection · pressure   PASS
+Expected: PAHH-201 · trip
+Actual:   PAHH-201, PAH-201 · stop
+
+13. Protection · low   PASS
+Expected: LALL-201 · trip
+Actual:   LALL-201, LAL-201 · stop
+
+14. Protection · cooling   PASS
+Expected: CW-201.FLT · trip
+Actual:   CW-201.FLT · stop
+
+15. Reset   PASS
+Expected: 44% · 120 MW · run
+Actual:   44.00% · 120.00 MW · run

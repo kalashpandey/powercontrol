@@ -1,0 +1,33 @@
+
+> powercontrol@1.0.0 test
+> vitest run --reporter verbose
+
+
+ RUN  v3.2.7 /workspace/work/power
+
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Drum balance' 2ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Normal auto · 150 s' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Load step · 150 s' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Drum step · 150 s' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Valve limits' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Manual feed' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Auto transfer' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Signal failure' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Acknowledgement' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Feed failure' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Protection · heat' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Protection · pressure' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Protection · low' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Protection · cooling' 0ms
+ ✓ src/engine.test.ts > Virtual first-pass panel > 'Reset' 0ms
+ ✓ src/engine.test.ts > Process and trip recovery > raises temperature and pressure warnings before excess firing trips the unit 2ms
+ ✓ src/engine.test.ts > Process and trip recovery > inhibits early restart and requires a distinct start after reset 6ms
+ ✓ src/engine.test.ts > Process and trip recovery > uses standby makeup for low level only with good feed and sensing 4ms
+ ✓ src/engine.test.ts > Process and trip recovery > prevents manual overfill and drains to the recovery band 4ms
+ ✓ src/engine.test.ts > Process and trip recovery > decays to warm standby after an operator stop 1ms
+
+ Test Files  1 passed (1)
+      Tests  20 passed (20)
+   Start at  15:47:50
+   Duration  466ms (transform 137ms, setup 0ms, collect 146ms, tests 22ms, environment 0ms, prepare 108ms)
+
